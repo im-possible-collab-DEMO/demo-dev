@@ -1,0 +1,181 @@
+.village {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  touch-action: pan-y; /* 세로 스크롤은 유지하고 가로로 끌면 마을이 회전 */
+  user-select: none;
+  cursor: grab;
+}
+
+.village:active {
+  cursor: grabbing;
+}
+
+.village-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* 확대했을 때 위아래 메뉴가 마을에 묻히지 않도록 가장자리를 흐리게 */
+.village::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s;
+  background: linear-gradient(
+    180deg,
+    var(--veil) 70px,
+    transparent 150px,
+    transparent calc(100% - 175px),
+    var(--veil) calc(100% - 85px)
+  );
+}
+
+.village.zoomed::after {
+  opacity: 1;
+}
+
+.village-spend {
+  --veil: rgba(244, 249, 252, 0.9);
+}
+
+.village-invest {
+  --veil: rgba(8, 13, 38, 0.86);
+}
+
+.village-anchor {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 12px;
+}
+
+.village-dandi {
+  z-index: 5;
+}
+
+/* 건물/단디 위에 뜨는 말풍선 */
+.village-bubble {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  z-index: 10;
+  transform: translateX(calc(-50% + var(--nudge, 0px)));
+  border-radius: 9px;
+  background: #f5f5f3;
+  font-size: 12px;
+  line-height: 16px;
+  color: #222;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  animation: bubble-pop 0.2s ease-out;
+}
+
+.village-bubble::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: calc(50% - var(--nudge, 0px));
+  margin-left: -10px;
+  border: 10px solid transparent;
+  border-top-color: #f5f5f3;
+  border-bottom: 0;
+}
+
+@keyframes bubble-pop {
+  from {
+    opacity: 0;
+    scale: 0.85;
+  }
+}
+
+.dandi-message {
+  width: 196px;
+  padding: 10px 14px 11px;
+  text-align: center;
+}
+
+.dandi-message button {
+  margin-top: 8px;
+  padding: 6px 18px;
+  border-radius: 999px;
+  background: var(--navy);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.village-dandi-body {
+  position: absolute;
+  inset: 0;
+}
+
+.village.editing .village-bubble {
+  display: none;
+}
+
+.village-expand {
+  position: absolute;
+  top: 105px;
+  left: 17px;
+  z-index: 20;
+  height: 24px;
+  padding: 0 11px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.86);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.village-expand.full {
+  height: 28px;
+  background: var(--mint);
+  border: 1px solid #6f9fc4;
+}
+
+.village-zoom {
+  position: absolute;
+  top: 142px;
+  right: 17px;
+  z-index: 20;
+  width: 36px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.86);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.village-zoom button {
+  display: block;
+  width: 36px;
+  height: 34px;
+  font-size: 20px;
+  line-height: 1;
+  color: var(--navy);
+}
+
+.village-zoom button + button {
+  border-top: 1px solid rgba(8, 78, 153, 0.12);
+}
+
+.village-zoom button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.village-zoom .village-zoom-reset {
+  height: 26px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.village-error {
+  position: absolute;
+  inset: 45% 20px auto;
+  text-align: center;
+  font-size: 14px;
+}

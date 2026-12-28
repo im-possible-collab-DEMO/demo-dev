@@ -1,0 +1,65 @@
+/* src/pages/Report.css */
+.report-summary {
+  padding: 0 16px 20px;
+  display: flex;
+  gap: 16px;
+}
+
+.report-summary-box {
+  flex: 1;
+  height: 83px;
+  padding: 16px 14px 0;
+}
+
+.report-summary-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #111;
+}
+
+.report-summary-value {
+  margin-top: 4px;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.3;
+  white-space: nowrap;
+  color: #111;
+}
+
+.report-summary-value span {
+  font-size: 10px;
+}
+
+.speed-card {
+  margin: 0 16px 12px;
+  padding: 15px 18px 18px;
+}
+
+.speed-title {
+  margin: 0 0 14px 8px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111;
+}
+
+.speed-compare {
+  margin: 16px 10px 0 8px;
+  font-size: 14.5px;
+  color: var(--text-sub);
+}
+
+.speed-compare div {
+  display: flex;
+  justify-content: space-between;
+  line-height: 29px;
+}
+
+.speed-compare dd {
+  margin: 0;
+  font-weight: 500;
+}
+
+.speed-compare .speed-current {
+  font-weight: 600;
+  color: var(--navy);
+}

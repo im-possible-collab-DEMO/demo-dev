@@ -1,0 +1,305 @@
+/* src/pages/EmotionZone.css */
+.emotion-tabs {
+  flex-shrink: 0;
+  height: 45px;
+  margin: 18px 17px 22px 23px;
+  padding: 3px;
+  display: flex;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.18);
+}
+
+.emotion-tabs button {
+  flex: 1;
+  border-radius: 9px;
+  font-size: 15px;
+  color: #555;
+}
+
+.emotion-tabs button.active {
+  background: #fafafa;
+  font-weight: 600;
+  color: #111;
+}
+
+/* ---------- 기록 탭 ---------- */
+.emotion-record {
+  padding: 0 17px 12px 23px;
+  display: flex;
+  flex-direction: column;
+}
+
+.bpm-card {
+  height: 45px;
+  margin-bottom: 15px;
+  padding: 0 27px 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-color: #c4c4c4;
+  border-radius: 10px;
+  color: #555;
+}
+
+.bpm-label {
+  flex: 1;
+  font-size: 13px;
+}
+
+.bpm-value {
+  font-size: 18px;
+  font-weight: 500;
+  color: #000;
+}
+
+.section-label {
+  margin: 0 4px 10px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #222;
+}
+
+.mood-row {
+  margin: 0 5px 8px 4px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.mood-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.mood-face {
+  width: 61px;
+  height: 61px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #e6e6e6;
+  border-radius: 9px;
+  background: #fff;
+}
+
+.mood-face img,
+.recent-face {
+  width: 31px;
+  height: 31px;
+}
+
+.mood-label {
+  font-size: 11.5px;
+  color: #555;
+}
+
+.mood-item.selected .mood-face {
+  border: 2px solid #c9bda9;
+  background: #fefaf4;
+}
+
+.mood-item.selected .mood-label {
+  font-weight: 600;
+  color: var(--icon);
+}
+
+.diary-input {
+  width: 100%;
+  height: 72px;
+  margin-bottom: 15px;
+  padding: 16px 11px;
+  border-color: #c4c4c4;
+  border-radius: 10px;
+  resize: none;
+  font: inherit;
+  font-size: 13px;
+  color: var(--text);
+}
+
+.diary-input::placeholder {
+  color: #aaa;
+}
+
+.emotion-submit {
+  height: 40px;
+  margin-bottom: 20px;
+  border-radius: 9px;
+  background: var(--blue);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.recent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.recent-item {
+  height: 60px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 21px;
+  border-color: #c4c4c4;
+  border-radius: 10px;
+}
+
+.recent-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #111;
+}
+
+.recent-text {
+  font-size: 12px;
+  color: #555;
+}
+
+/* ---------- 통계 탭 ---------- */
+.emotion-stats {
+  padding: 0 17px 12px 22px;
+}
+
+.calendar-card {
+  padding: 18px 32px 14px 27px;
+  border-color: #c9c9c9;
+  border-radius: 10px;
+}
+
+.calendar-header {
+  margin-bottom: 14px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 13.5px;
+  color: #444;
+}
+
+.calendar-grid {
+  margin: 0 14px;
+  display: grid;
+  grid-template-columns: repeat(7, 35px);
+  justify-content: center;
+  gap: 7px 2.5px;
+}
+
+.calendar-weekday {
+  margin-bottom: 4px;
+  text-align: center;
+  font-size: 11.5px;
+  color: #777;
+}
+
+.calendar-day {
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #6e7180;
+}
+
+.level-calm {
+  background: #e8ecfc;
+}
+
+.level-normal {
+  background: #bbc5f3;
+}
+
+.level-stress {
+  background: #6b7bdc;
+  color: #fff;
+}
+
+.level-outside {
+  color: #ccc;
+}
+
+.calendar-legend {
+  margin-top: 16px;
+  padding-top: 12px;
+  display: flex;
+  gap: 8px;
+  border-top: 1px solid #ddd;
+  font-size: 11.5px;
+  color: #777;
+}
+
+.calendar-legend span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.calendar-legend i {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
+
+.pattern-title {
+  margin: 17px 4px 12px;
+  font-size: 14px;
+  color: #444;
+}
+
+.pattern-card {
+  min-height: 71px;
+  margin-bottom: 13px;
+  padding: 12px 46px 12px 17px;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  border-radius: 9px;
+  font-size: 13.5px;
+  line-height: 20px;
+  word-break: keep-all;
+}
+
+.pattern-card svg {
+  flex-shrink: 0;
+}
+
+.pattern-card strong {
+  font-weight: 600;
+}
+
+.pattern-card.negative {
+  background: #ffebeb;
+  color: #9b2626;
+}
+
+.pattern-card.positive {
+  background: #e8f4e8;
+  color: #146b1c;
+}
+
+.bpm-card:has(+ .bpm-card) {
+  margin-bottom: 9px;
+}
+
+.calendar-day[aria-pressed='true'] {
+  outline: 2px solid var(--navy);
+  outline-offset: -1px;
+}
+
+.calendar-day:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.calendar-selected {
+  margin: 11px 4px 0;
+  text-align: center;
+  font-size: 13px;
+  color: #444;
+}
+
+.calendar-selected b {
+  font-weight: 600;
+  color: var(--navy);
+}

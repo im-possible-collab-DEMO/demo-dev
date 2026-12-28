@@ -1,0 +1,241 @@
+/* src/pages/BuildingStudio.css */
+/* 아래 항목을 고르는 동안에도 미리보기가 계속 보이도록 위쪽에 고정 */
+.studio-top {
+  position: sticky;
+  top: 0;
+  z-index: 15;
+  flex-shrink: 0;
+  padding-bottom: 8px;
+  background: linear-gradient(180deg, #fff calc(100% - 10px), rgba(255, 255, 255, 0));
+}
+
+.studio-level {
+  position: absolute;
+  inset: auto 0 0;
+  height: 50px;
+  padding: 8px 14px 0;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-content: start;
+  gap: 5px 10px;
+  background: #fff;
+  font-size: 13px;
+  line-height: 17px;
+  color: #333;
+}
+
+.studio-level b {
+  margin-right: 3px;
+  color: var(--navy);
+}
+
+.studio-level .bar-track {
+  grid-column: 1 / -1;
+  order: 1;
+  height: 7px;
+  background: #dfe6ec;
+}
+
+.studio-level .bar-fill {
+  transition: width 0.4s ease;
+}
+
+.studio-level-next {
+  text-align: right;
+  font-size: 11.5px;
+  color: var(--text-sub);
+}
+
+.studio-tabs {
+  margin: 14px 17px 4px;
+}
+
+.studio-body {
+  padding: 12px 20px 16px;
+}
+
+.studio-field {
+  display: block;
+  min-width: 0;
+  margin: 0 0 17px;
+  padding: 0;
+  border: 0;
+}
+
+.studio-field legend,
+.studio-label {
+  display: block;
+  margin-bottom: 7px;
+  padding: 0;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #222;
+}
+
+.studio-entry {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr auto;
+  gap: 7px;
+}
+
+.studio-amount {
+  text-align: right;
+}
+
+.studio-add {
+  padding: 0 15px;
+  border-radius: 10px;
+  background: var(--blue);
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.studio-add:disabled {
+  background: #c9d3dd;
+  cursor: default;
+}
+
+.studio-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.studio-swatches button {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.14);
+}
+
+.studio-swatches button[aria-pressed='true'] {
+  outline: 2.5px solid var(--icon);
+  outline-offset: 2px;
+}
+
+.studio-random {
+  width: 100%;
+  height: 40px;
+  margin-bottom: 17px;
+  border: 1.5px dashed #8fb4d3;
+  border-radius: 10px;
+  background: #f4fbfa;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.studio-records {
+  margin: 0;
+  padding: 2px 6px 2px 14px;
+  list-style: none;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.studio-records li {
+  height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+}
+
+.studio-records li + li {
+  border-top: 1px solid #edf0f3;
+}
+
+.studio-record-date {
+  flex-shrink: 0;
+  font-size: 11.5px;
+  color: var(--text-sub);
+}
+
+.studio-record-memo {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.studio-records b {
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.studio-records button {
+  width: 30px;
+  height: 36px;
+  font-size: 17px;
+  color: #8a949e;
+}
+
+.studio-slots {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+
+.studio-slots button {
+  min-width: 0;
+  padding: 11px 13px;
+  border: 1px solid #d3d9df;
+  border-radius: 12px;
+  background: #fff;
+  text-align: left;
+}
+
+.studio-slots button[aria-pressed='true'] {
+  border-color: var(--icon);
+  background: #e6f1f9;
+}
+
+.studio-slots b {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.studio-slots span {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 12px;
+  color: var(--text-sub);
+}
+
+.studio-hint {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--text-sub);
+}
+
+.studio-footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 20;
+  margin-top: auto;
+  padding: 18px 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0), #fff 16px);
+}
+
+.studio-footer p {
+  margin-bottom: 7px;
+  font-size: 12px;
+  color: var(--text-sub);
+}
+
+.studio-footer .record-button {
+  margin: 0;
+}
+
+.studio-footer .record-button[aria-disabled='true'] {
+  opacity: 0.55;
+}

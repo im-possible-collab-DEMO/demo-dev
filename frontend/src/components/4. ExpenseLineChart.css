@@ -1,0 +1,32 @@
+.expense-chart{
+    width:100%;
+}
+
+.legend{
+    display:flex;
+    justify-content:flex-end;
+    gap:12px;
+    font-size:10px;
+    margin-bottom:4px;
+}
+
+.legend span{
+    display:flex;
+    align-items:center;
+    gap:4px;
+}
+
+.legend i{
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    display:inline-block;
+}
+
+.blue{
+    background:#4D5DFF;
+}
+
+.gray{
+    background:#BEBEBE;
+}

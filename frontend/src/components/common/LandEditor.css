@@ -1,0 +1,88 @@
+.village.editing ~ .record-button,
+.village.editing ~ .bottom-nav,
+.village.editing ~ .mode-toggle {
+  visibility: hidden;
+}
+
+.land-editor {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 45;
+  padding: 14px 16px 18px;
+  border-radius: 22px 22px 0 0;
+  background: #fff;
+  box-shadow: 0 -4px 14px rgba(0, 20, 50, 0.22);
+  animation: land-up 0.25s ease-out;
+}
+
+@keyframes land-up {
+  from {
+    transform: translateY(100%);
+  }
+}
+
+.land-hint {
+  min-height: 19px;
+  margin-bottom: 11px;
+  text-align: center;
+  font-size: 13px;
+  color: #333;
+}
+
+.land-tools {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 7px;
+}
+
+.land-tools button {
+  height: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border: 1px solid #d3d9df;
+  border-radius: 12px;
+  font-size: 12px;
+  color: #444;
+}
+
+.land-tools span {
+  font-size: 21px;
+  line-height: 1.1;
+}
+
+.land-tools button[aria-pressed='true'] {
+  border-color: var(--icon);
+  background: #e6f1f9;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.land-actions {
+  margin-top: 11px;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 8px;
+}
+
+.land-actions button {
+  height: 42px;
+  border-radius: 999px;
+  background: #eef2f6;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #4b5a68;
+}
+
+.land-actions button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.land-actions .land-done {
+  border: 1px solid #6f9fc4;
+  background: var(--mint);
+  color: var(--navy);
+}

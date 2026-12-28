@@ -1,0 +1,54 @@
+/* src/components/common/BottomNav.css */
+.bottom-nav {
+  position: sticky;
+  bottom: 0;
+  z-index: 30;
+  flex-shrink: 0;
+  margin-top: auto; /* 내용이 짧아도 항상 프레임 하단에 위치 */
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 18px 20px;
+}
+
+.bottom-nav-solid {
+  background: #fff;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.nav-icon {
+  width: 30px;
+  height: 30px;
+  object-fit: none; /* 원본 크기 그대로 표시 */
+}
+
+.nav-label {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  white-space: nowrap;
+  color: var(--navy);
+}
+
+.nav-item[aria-current='page'] .nav-label {
+  font-weight: 700;
+}
+
+.bottom-nav-dark .nav-label {
+  color: #fff;
+}
+
+/* 어두운 배경에서는 아이콘 이미지를 흰색으로 */
+.bottom-nav-dark .nav-icon {
+  filter: brightness(0) invert(1);
+}
+
+/* 배경이 투명한 메뉴는 위에 떠 있으면 버튼과 겹쳐 보이므로 내용 맨 아래에 둠 */
+.bottom-nav-clear {
+  position: relative;
+}

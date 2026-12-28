@@ -1,0 +1,25 @@
+.pager-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  padding: 8px 0 18px;
+  color: #3b4a5a;
+}
+
+.pager-nav svg {
+  display: block;
+}
+
+.pager-label {
+  min-width: 48px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 500;
+  color: #2b1d1d;
+}
+
+.pager-nav button:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
