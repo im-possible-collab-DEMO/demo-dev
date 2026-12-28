@@ -1,0 +1,56 @@
+/* src/components/common/TopBar.css */
+.top-bar {
+  position: relative;
+  flex-shrink: 0;
+  height: 86px;
+  padding: 26px 16px 0 23px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--icon);
+}
+
+.top-bar-left,
+.top-bar-icons {
+  display: flex;
+  align-items: center;
+}
+
+.top-bar-left {
+  gap: 6px;
+}
+
+.top-bar-icons {
+  gap: 17px;
+}
+
+.top-bar button,
+.top-bar svg {
+  display: block;
+}
+
+.top-bar-title {
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--navy);
+}
+
+/* logo.png는 사방에 투명 여백이 있어서 로고 부분만 보이게 잘라냄 */
+.logo-button {
+  position: relative;
+  width: 82px;
+  height: 44px;
+  overflow: hidden;
+}
+
+.logo-button img {
+  position: absolute;
+  top: -24px;
+  left: -10px;
+  width: 102px;
+}
+
+.top-bar-dark {
+  color: #fff;
+}

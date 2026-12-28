@@ -1,0 +1,59 @@
+.building-picker {
+  position: absolute;
+  left: 50%;
+  z-index: 40;
+  width: max-content;
+  max-width: 332px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px;
+  transform: translate(-50%, -100%);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.building-picker button {
+  width: 46px;
+  height: 46px;
+  padding: 2px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+}
+
+.building-picker .building-picker-custom {
+  background: linear-gradient(180deg, #eef6fb, #c7dcea);
+}
+
+.building-picker .building-picker-new {
+  border: 1.5px dashed #8fb4d3;
+  background: #f4fbfa;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 14px;
+  color: var(--navy);
+}
+
+/* 메인 화면의 "기록하기" 버튼 (소비/투자 공용) */
+.record-button {
+  position: relative;
+  flex-shrink: 0;
+  align-self: center;
+  margin: auto auto clamp(12px, 10dvh, 84px);
+  width: 305px;
+  max-width: 85%;
+  height: 40px;
+  border: 1px solid #6f9fc4;
+  border-radius: 999px;
+  background: var(--mint);
+  color: var(--navy);
+  font-size: 17px;
+  font-weight: 600;
+  box-shadow: 0 4px 3px rgba(20, 50, 80, 0.55);
+}
+
+.record-button + .bottom-nav {
+  margin-top: 0;
+}

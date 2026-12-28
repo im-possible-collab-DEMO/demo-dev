@@ -1,0 +1,30 @@
+/* src/pages/InvestDetail.css */
+.invest-detail-container {
+  width: 100%;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.id-image-wrapper {
+  position: relative;
+  width: 100%;
+  line-height: 0;
+}
+
+.id-bg {
+  width: 100%;
+  display: block;
+}
+
+/* 이미지 속 '‹' 화살표 위치에 맞춘 투명 클릭 영역 - 좌표 조절 필요 */
+.id-back-button {
+  position: absolute;
+  top: 6%;
+  left: 6%;
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}

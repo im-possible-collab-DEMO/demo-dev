@@ -1,0 +1,9 @@
+.home-main {
+  display: contents;
+}
+
+/* 시작 화면에 가려져 있는 동안 */
+.home-behind {
+  height: 100%;
+  overflow: hidden;
+}

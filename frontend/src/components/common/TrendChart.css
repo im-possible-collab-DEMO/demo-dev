@@ -1,0 +1,66 @@
+.trend-legend {
+  display: flex;
+  gap: 10px;
+  height: 14px;
+  margin-bottom: 2px;
+  font-size: 9px;
+  line-height: 14px;
+  color: var(--text-sub);
+}
+
+.trend-legend-current::before,
+.trend-legend-previous::before {
+  content: '';
+  display: inline-block;
+  width: 10px;
+  margin-right: 4px;
+  vertical-align: middle;
+  border-top: 1.5px solid #2f80d0;
+}
+
+.trend-legend-previous::before {
+  border-top: 1.5px dashed #777;
+}
+
+.trend-legend-day {
+  margin-left: auto;
+}
+
+.trend-chart svg {
+  display: block;
+  width: 100%;
+  touch-action: pan-y;
+}
+
+.trend-chart text {
+  font-size: 8px;
+  fill: #777;
+}
+
+.trend-grid {
+  stroke: #ececec;
+}
+
+.trend-cursor {
+  stroke: #bbb;
+}
+
+.trend-current,
+.trend-previous {
+  fill: none;
+  stroke-linejoin: round;
+}
+
+.trend-current {
+  stroke: #2f80d0;
+  stroke-width: 1.5;
+}
+
+.trend-previous {
+  stroke: #777;
+  stroke-dasharray: 3 2.5;
+}
+
+.trend-dot {
+  fill: #2f80d0;
+}

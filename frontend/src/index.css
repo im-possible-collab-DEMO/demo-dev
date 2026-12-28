@@ -1,0 +1,222 @@
+:root {
+  /* 디자인 시안에서 추출한 공통 색상 */
+  --navy: #084e99;
+  --blue: #729cc8;
+  --icon: #3a7aaf;
+  --mint: #d3fff2;
+  --text: #333;
+  --text-sub: #6b6b6b;
+  --line: #d6dade;
+  --track: #f3f3f3;
+  --up: #a30000;
+  --down: #084e99;
+
+  font: 16px/1.4 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo',
+    'Malgun Gothic', system-ui, sans-serif;
+  color-scheme: light;
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #dcdcdc; /* 프레임 바깥 영역 */
+}
+
+#root {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 기본 프레임: 391 x 843 */
+.app-shell {
+  position: relative;
+  width: 100%;
+  max-width: 391px;
+  height: 100dvh;
+  max-height: 843px;
+  overflow: hidden auto;
+  scrollbar-width: none;
+  background: #fff;
+}
+
+.app-shell::-webkit-scrollbar {
+  display: none;
+}
+
+/* 실제 휴대폰에서는 화면을 꽉 채움 */
+@media (max-width: 480px) {
+  .app-shell {
+    max-width: none;
+    max-height: none;
+  }
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+button {
+  padding: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* ---------- 여러 화면에서 함께 쓰는 스타일 ---------- */
+.page {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, #e9f5f1 0, #fff 190px);
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.bar-track {
+  height: 11px;
+  border-radius: 999px;
+  background: var(--track);
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+}
+
+.pixel-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* 두세 칸짜리 탭 */
+.segment {
+  flex-shrink: 0;
+  height: 45px;
+  padding: 3px;
+  display: flex;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.18);
+}
+
+.segment button {
+  flex: 1;
+  border-radius: 9px;
+  font-size: 15px;
+  color: #555;
+}
+
+.segment button.active {
+  background: #eef4f9;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+/* 입력칸과 선택 버튼 */
+.text-input {
+  width: 100%;
+  min-width: 0;
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid #c4c9cf;
+  border-radius: 10px;
+  background: #fff;
+  font: inherit;
+  font-size: 16px; /* 16px보다 작으면 아이폰에서 입력할 때 화면이 확대됨 */
+  color: var(--text);
+}
+
+.text-input::placeholder {
+  font-size: 13.5px;
+  color: #a3a9af;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.chips button {
+  height: 34px;
+  padding: 0 14px;
+  border: 1px solid #d3d9df;
+  border-radius: 999px;
+  background: #fff;
+  font-size: 13px;
+  color: #444;
+}
+
+.chips button[aria-pressed='true'] {
+  border-color: var(--icon);
+  background: #e6f1f9;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+/* 기록 페이지의 "+ 기록 추가" */
+.add-record {
+  height: 46px;
+  margin: 0 17px 16px;
+  flex-shrink: 0;
+  border: 1.5px dashed #8fb4d3;
+  border-radius: 14px;
+  background: #f4fbfa;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.record-remove {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  font-size: 17px;
+  line-height: 1;
+  color: #8a949e;
+}
+
+.category-badge {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #eef2f6;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #6b7580;
+}
+
+.empty-note {
+  padding: 26px 20px;
+  text-align: center;
+  font-size: 13.5px;
+  color: var(--text-sub);
+}

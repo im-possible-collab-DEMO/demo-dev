@@ -1,0 +1,279 @@
+/* src/pages/MyPage.css */
+.my-profile {
+  margin: 16px 17px 18px;
+  padding: 14px 16px 12px;
+  display: grid;
+  grid-template-columns: 58px 1fr;
+  align-items: center;
+  gap: 0 12px;
+}
+
+.my-profile img {
+  width: 58px;
+}
+
+.my-profile-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.my-profile-text {
+  font-size: 12.5px;
+  color: var(--text-sub);
+}
+
+.my-profile dl {
+  grid-column: 1 / -1;
+  margin: 12px 0 0;
+  padding-top: 10px;
+  display: flex;
+  border-top: 1px dashed #c3d0dc;
+}
+
+.my-profile dl div {
+  flex: 1;
+  text-align: center;
+}
+
+.my-profile dl div + div {
+  border-left: 1px solid #e6eaee;
+}
+
+.my-profile dt {
+  font-size: 11px;
+  color: var(--text-sub);
+}
+
+.my-profile dd {
+  margin: 0;
+  font-size: 14.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--navy);
+}
+
+.my-tabs {
+  margin: 0 17px 18px;
+}
+
+.my-section {
+  margin: 0 23px 9px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #444;
+}
+
+.my-list {
+  padding: 0 17px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.my-building {
+  position: relative;
+}
+
+.my-building-main {
+  width: 100%;
+  padding: 11px 16px 11px 11px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  text-align: left;
+}
+
+.my-building-thumb {
+  flex-shrink: 0;
+  width: 88px;
+  height: 96px;
+  padding: 4px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #eef6fb, #c7dcea);
+}
+
+.thumb-invest {
+  background: linear-gradient(180deg, #141d4a, #33447e);
+}
+
+.my-building-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.my-building-name {
+  padding-right: 24px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 15px;
+  font-weight: 600;
+  color: #222;
+}
+
+.my-building-meta,
+.my-building-next {
+  font-size: 11.5px;
+  color: var(--text-sub);
+}
+
+.my-building-total {
+  margin: 1px 0 4px;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.my-building .bar-track,
+.my-building .bar-fill {
+  display: block;
+}
+
+.my-building .bar-track {
+  height: 7px;
+  margin-bottom: 4px;
+  background: #e9edf1;
+}
+
+.my-building-remove {
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  width: 30px;
+  height: 30px;
+  font-size: 19px;
+  line-height: 1;
+  color: #8a949e;
+}
+
+.my-new {
+  height: 58px;
+  border: 1.5px dashed #8fb4d3;
+  border-radius: 14px;
+  background: #f4fbfa;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.my-new span {
+  margin-right: 8px;
+  font-size: 19px;
+}
+
+.my-slots {
+  margin: 0 17px 16px;
+  padding: 4px 14px;
+}
+
+.my-slot {
+  height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 13.5px;
+  color: #6b7580;
+}
+
+.my-slot + .my-slot {
+  border-top: 1px solid #edf0f3;
+}
+
+.my-slot-number {
+  width: 23px;
+  height: 23px;
+  display: grid;
+  place-items: center;
+  border: 1px dashed #9aa7b3;
+  border-radius: 50%;
+  font-size: 11.5px;
+}
+
+.my-slot.filled .my-slot-number {
+  border: 0;
+  background: var(--blue);
+  color: #fff;
+}
+
+.my-slot-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.my-slot.filled .my-slot-name {
+  color: #222;
+}
+
+.my-slot button {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #eef2f6;
+  font-size: 12px;
+  color: #4b5a68;
+}
+
+.my-link {
+  align-self: center;
+  padding: 2px 10px;
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: var(--icon);
+}
+
+.my-samples {
+  margin: 0 17px 18px;
+  padding: 13px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--text-sub);
+  cursor: pointer;
+}
+
+.my-samples b {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #222;
+}
+
+.my-samples input {
+  flex-shrink: 0;
+  appearance: none;
+  position: relative;
+  width: 44px;
+  height: 26px;
+  border-radius: 999px;
+  background: #c9d3dd;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.my-samples input::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+  transition: translate 0.2s;
+}
+
+.my-samples input:checked {
+  background: var(--icon);
+}
+
+.my-samples input:checked::after {
+  translate: 18px 0;
+}
